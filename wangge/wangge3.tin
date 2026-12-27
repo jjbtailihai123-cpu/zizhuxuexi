@@ -1,0 +1,2491 @@
+// tetin file version 1.1
+// written by undo_logger - version 16.1 on Sun Dec 27 17:13:26 2026
+// written by undo_logger - version 16.1 on Sun Dec 27 17:15:31 2026
+// written by undo_logger - version 16.1 on Sun Dec 27 17:17:35 2026
+// written by undo_logger - version 16.1 on Sun Dec 27 17:19:55 2026
+// written by undo_logger - version 16.1 on Sun Dec 27 17:20:25 2026
+// written by ICEM CFD - version 16.1 on Sun Dec 27 17:57:20 2026
+// written by ICEM CFD - version 16.1 on Sun Dec 27 18:07:38 2026
+
+set_triangulation_tolerance 0.001
+define_family TANTAN color 3391423
+define_family NAMIGERE color 13023027
+define_family LVHEJIN color 11547597
+define_family TAOCIWA1 color 9168691
+define_family FCA15 color 16343603
+define_family TANTAN_OUTER color 6748211
+define_family TANTAN_INNER color 14824340
+define_family TANTAN_SIDE1 color 4406526
+define_family TANTAN_SIDE2 color 16084531
+define_family TANTAN_SIDE3 color 3398812
+define_family TANTAN_SIDE4 color 12989367
+define_family NAMIGERE_SIDE1 color 16069486
+define_family NAMIGERE_SIDE2 color 4455996
+define_family NAMIGERE_SIDE3 color 6697976
+define_family NAMIGERE_SIDE4 color 14849075
+define_family NAMIGERE_DOWN color 3382492
+define_family LVHEJIN_SIDE1 color 3373041
+define_family LVHEJIN_SIDE2 color 16659786
+define_family LVHEJIN_SIDE3 color 3406430
+define_family LVHEJIN_SIDE4 color 9122791
+define_family LVHEJIN_DOWN color 10802739
+define_family TAOCIWA1_SIDE1 color 16665141
+define_family TAOCIWA1_SIDE2 color 3404151
+define_family TAOCIWA1_SIDE3 color 10761174
+define_family TAOCIWA1_SIDE4 color 11586867
+define_family TAOCIWA1_DOWN color 3366650
+define_family TAOCIWA2_SIDE1 color 16528214
+define_family TAOCIWA2_SIDE2 color 3407186
+define_family TAOCIWA2_SIDE3 color 8336365
+define_family TAOCIWA2_SIDE4 color 13675571
+define_family TAOCIWA2_DOWN color 3376107
+define_family TAOCIWA3_DOWN color 3385555
+define_family TAOCIWA3_SIDE1 color 15676283
+define_family TAOCIWA3_SIDE2 color 5176627
+define_family TAOCIWA3_SIDE3 color 5911547
+define_family TAOCIWA3_SIDE4 color 15304499
+define_family TAOCIWA4_DOWN1 color 3393972
+define_family TAOCIWA4_SIDE1 color 14234528
+define_family TAOCIWA4_SIDE2 color 7598899
+define_family TAOCIWA4_SIDE3 color 3688446
+define_family TAOCIWA4_SIDE4 color 16343603
+define_family FCA1_UP color 3405418
+define_family FCA1_DOWN color 3400848
+define_family FCA1_SIDE1 color 12268482
+define_family FCA1_SIDE2 color 10018611
+define_family FCA1_SIDE3 color 3369718
+define_family FCA1_SIDE4 color 16727871
+define_family FCA2_SIDE1 color 12304947
+define_family FCA2_SIDE2 color 3379428
+define_family FCA2_SIDE3 color 16331618
+define_family FCA2_SIDE4 color 3735111
+define_family FCA2_UP color 7549939
+define_family FCA2_DOWN color 9974751
+define_family FCA3_UP color 15694643
+define_family FCA3_DOWN color 14262323
+define_family FCA3_SIDE1 color 3388617
+define_family FCA3_SIDE2 color 15283079
+define_family FCA3_SIDE3 color 5962547
+define_family FCA3_SIDE4 color 5125117
+define_family FCA4_UP color 3402627
+define_family FCA4_DOWN color 3396520
+define_family FCA4_SIDE1 color 13644716
+define_family FCA4_SIDE2 color 8383795
+define_family FCA4_SIDE3 color 3363581
+define_family FCA4_SIDE4 color 16537139
+define_family BLOCK_LVHEJIN color 5176627
+define_family BLOCK_NAMIGERE color 5911547
+define_family BLOCK_TAOCIWA1 color 3393972
+define_family BLOCK_TAOCIWA2 color 14234528
+define_family BLOCK_TAOCIWA3 color 7598899
+define_family BLOCK_TAOCIWA4 color 3688446
+define_family BLOCK_FCA15_1 color 8336365
+define_family BLOCK_FCA15_2 color 13675571
+define_family BLOCK_FCA15_3 color 3385555
+define_family BLOCK_FCA15_4 color 15676283
+define_family BLOCK_TANTAN color 15304499
+
+prescribed_point 0 0 0.1 family TANTAN name TANTAN.64
+prescribed_point 0.2 0 0.1 family TANTAN name TANTAN.65
+prescribed_point 0.2 0.2 0.1 family TANTAN name TANTAN.66
+prescribed_point 0 0.2 0.1 family TANTAN name TANTAN.67
+prescribed_point 0 0.2 -0.035 family LVHEJIN name LVHEJIN.67
+prescribed_point 0.2 0.2 -0.035 family LVHEJIN name LVHEJIN.68
+prescribed_point 0.2 0 -0.035 family LVHEJIN name LVHEJIN.69
+prescribed_point 0 0 -0.035 family LVHEJIN name LVHEJIN.70
+prescribed_point 0.015 0.085 0 family TAOCIWA1 name TAOCIWA1.74
+prescribed_point 0.085 0.085 0 family TAOCIWA1 name TAOCIWA1.75
+prescribed_point 0.085 0.015 0 family TAOCIWA1 name TAOCIWA1.76
+prescribed_point 0.015 0.015 0 family TAOCIWA1 name TAOCIWA1.77
+prescribed_point 0 0 -0.029999999329448 family NAMIGERE name NAMIGERE.88
+prescribed_point 0.2 0 -0.029999999329448 family NAMIGERE name NAMIGERE.89
+prescribed_point 0.20000000298023 0 3.3527611242867e-010 family NAMIGERE name NAMIGERE.90
+prescribed_point 0 0 3.3527611242867e-010 family NAMIGERE name NAMIGERE.91
+prescribed_point 0.2 0.2 -0.029999999329448 family NAMIGERE name NAMIGERE.92
+prescribed_point 0 0.2 -0.029999999329448 family NAMIGERE name NAMIGERE.93
+prescribed_point 0 0.20000000298023 3.3527611242867e-010 family NAMIGERE name NAMIGERE.94
+prescribed_point 0.20000000298023 0.20000000298023 3.3527611242867e-010 family NAMIGERE name NAMIGERE.95
+prescribed_point 0.18500000298023 0.085 0 family TAOCIWA1 name TAOCIWA1.111
+prescribed_point 0.11500000298023 0.085 0 family TAOCIWA1 name TAOCIWA1.112
+prescribed_point 0.18500000298023 0.085 0.04 family TAOCIWA1 name TAOCIWA1.113
+prescribed_point 0.11500000298023 0.085 0.04 family TAOCIWA1 name TAOCIWA1.114
+prescribed_point 0.11500000298023 0.015 0 family TAOCIWA1 name TAOCIWA1.115
+prescribed_point 0.18500000298023 0.015 0 family TAOCIWA1 name TAOCIWA1.116
+prescribed_point 0.11500000298023 0.015 0.04 family TAOCIWA1 name TAOCIWA1.117
+prescribed_point 0.18500000298023 0.015 0.04 family TAOCIWA1 name TAOCIWA1.118
+prescribed_point 0.11500000298023 0.18500000298023 0.04 family TAOCIWA1 name TAOCIWA1.129
+prescribed_point 0.18500000298023 0.18500000298023 0.04 family TAOCIWA1 name TAOCIWA1.130
+prescribed_point 0.18500000298023 0.11500000298023 0.04 family TAOCIWA1 name TAOCIWA1.133
+prescribed_point 0.11500000298023 0.11500000298023 0.04 family TAOCIWA1 name TAOCIWA1.134
+prescribed_point 0.18500000298023 0.11500000298023 0 family TAOCIWA1 name TAOCIWA1.137
+prescribed_point 0.18500000298023 0.18500000298023 0 family TAOCIWA1 name TAOCIWA1.138
+prescribed_point 0.11500000298023 0.11500000298023 0 family TAOCIWA1 name TAOCIWA1.139
+prescribed_point 0.11500000298023 0.18500000298023 0 family TAOCIWA1 name TAOCIWA1.140
+prescribed_point 0.015 0.11500000298023 0 family TAOCIWA1 name TAOCIWA1.151
+prescribed_point 0.085 0.11500000298023 0 family TAOCIWA1 name TAOCIWA1.152
+prescribed_point 0.015 0.11500000298023 0.04 family TAOCIWA1 name TAOCIWA1.153
+prescribed_point 0.085 0.11500000298023 0.04 family TAOCIWA1 name TAOCIWA1.154
+prescribed_point 0.085 0.18500000298023 0 family TAOCIWA1 name TAOCIWA1.155
+prescribed_point 0.015 0.18500000298023 0 family TAOCIWA1 name TAOCIWA1.156
+prescribed_point 0.085 0.18500000298023 0.04 family TAOCIWA1 name TAOCIWA1.157
+prescribed_point 0.015 0.18500000298023 0.04 family TAOCIWA1 name TAOCIWA1.158
+prescribed_point 0.085 0.18500000298023 0.07999999910593 family FCA15 name FCA15.178
+prescribed_point 0.015 0.18500000298023 0.07999999910593 family FCA15 name FCA15.179
+prescribed_point 0.015 0.11500000298023 0.07999999910593 family FCA15 name FCA15.182
+prescribed_point 0.085 0.11500000298023 0.07999999910593 family FCA15 name FCA15.183
+prescribed_point 0.18500000298023 0.11500000298023 0.07999999910593 family FCA15 name FCA15.202
+prescribed_point 0.11500000298023 0.11500000298023 0.07999999910593 family FCA15 name FCA15.203
+prescribed_point 0.11500000298023 0.18500000298023 0.07999999910593 family FCA15 name FCA15.206
+prescribed_point 0.18500000298023 0.18500000298023 0.07999999910593 family FCA15 name FCA15.207
+prescribed_point 0.11500000298023 0.015 0.07999999910593 family FCA15 name FCA15.222
+prescribed_point 0.18500000298023 0.015 0.07999999910593 family FCA15 name FCA15.223
+prescribed_point 0.18500000298023 0.085 0.07999999910593 family FCA15 name FCA15.226
+prescribed_point 0.11500000298023 0.085 0.07999999910593 family FCA15 name FCA15.227
+prescribed_point 0.015 0.085 0.03999999910593 family FCA15 name FCA15.244
+prescribed_point 0.085 0.085 0.03999999910593 family FCA15 name FCA15.245
+prescribed_point 0.015 0.085 0.07999999910593 family FCA15 name FCA15.246
+prescribed_point 0.085 0.085 0.07999999910593 family FCA15 name FCA15.247
+prescribed_point 0.085 0.015 0.03999999910593 family FCA15 name FCA15.248
+prescribed_point 0.015 0.015 0.03999999910593 family FCA15 name FCA15.249
+prescribed_point 0.085 0.015 0.07999999910593 family FCA15 name FCA15.250
+prescribed_point 0.015 0.015 0.07999999910593 family FCA15 name FCA15.251
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S1e0 vertex1 NAMIGERE.94 vertex2 NAMIGERE.95
+bspline
+2,2,0
+0,0,1,1
+0,0.2,0
+0.2,0.2,0
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S1e1 vertex1 NAMIGERE.95 vertex2 NAMIGERE.90
+bspline
+2,2,0
+0,0,1,1
+0.2,0.2,0
+0.2,0,0
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S1e2 vertex1 NAMIGERE.90 vertex2 NAMIGERE.91
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0,0
+0,0,0
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S1e3 vertex1 NAMIGERE.91 vertex2 NAMIGERE.94
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0,0
+0,0.2,0
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S2e4 vertex1 TANTAN.64 vertex2 TANTAN.65
+bspline
+2,2,0
+0,0,1,1
+0,0,0.1
+0.2,0,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S2e5 vertex1 TANTAN.65 vertex2 TANTAN.66
+bspline
+2,2,0
+0,0,1,1
+0.2,0,0.1
+0.2,0.2,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S2e6 vertex1 TANTAN.66 vertex2 TANTAN.67
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0.2,0.1
+0,0.2,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S2e7 vertex1 TANTAN.67 vertex2 TANTAN.64
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0.2,0.1
+0,0,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S3e9 vertex1 NAMIGERE.90 vertex2 TANTAN.65
+bspline
+2,2,0
+0,0,1,1
+0.2,0,0
+0.2,0,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S3e11 vertex1 TANTAN.64 vertex2 NAMIGERE.91
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0,0.1
+0,0,0
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S4e13 vertex1 NAMIGERE.94 vertex2 TANTAN.67
+bspline
+2,2,0
+0,0,1,1
+0,0.2,0
+0,0.2,0.1
+define_curve family TANTAN tetra_size 1e+010 name box8.GEOM.02.S4e15 vertex1 TANTAN.66 vertex2 NAMIGERE.95
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0.2,0.1
+0.2,0.2,0
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S1e32 vertex1 LVHEJIN.67 vertex2 LVHEJIN.68
+bspline
+2,2,0
+0,0,1,1
+0,0.2,-0.035
+0.2,0.2,-0.035
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S1e33 vertex1 LVHEJIN.68 vertex2 LVHEJIN.69
+bspline
+2,2,0
+0,0,1,1
+0.2,0.2,-0.035
+0.2,0,-0.035
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S1e34 vertex1 LVHEJIN.69 vertex2 LVHEJIN.70
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0,-0.035
+0,0,-0.035
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S1e35 vertex1 LVHEJIN.70 vertex2 LVHEJIN.67
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0,-0.035
+0,0.2,-0.035
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S2e36 vertex1 NAMIGERE.88 vertex2 NAMIGERE.89
+bspline
+2,2,0
+0,0,1,1
+0,0,-0.03
+0.2,0,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S2e37 vertex1 NAMIGERE.89 vertex2 NAMIGERE.92
+bspline
+2,2,0
+0,0,1,1
+0.2,0,-0.03
+0.2,0.2,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S2e38 vertex1 NAMIGERE.92 vertex2 NAMIGERE.93
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0.2,-0.03
+0,0.2,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S2e39 vertex1 NAMIGERE.93 vertex2 NAMIGERE.88
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0.2,-0.03
+0,0,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S3e41 vertex1 LVHEJIN.69 vertex2 NAMIGERE.89
+bspline
+2,2,0
+0,0,1,1
+0.2,0,-0.035
+0.2,0,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S3e43 vertex1 NAMIGERE.88 vertex2 LVHEJIN.70
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0,-0.03
+0,0,-0.035
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S4e45 vertex1 LVHEJIN.67 vertex2 NAMIGERE.93
+bspline
+2,2,0
+0,0,1,1
+0,0.2,-0.035
+0,0.2,-0.03
+define_curve family LVHEJIN tetra_size 1e+010 name box8.LVHEJIN.00.S4e47 vertex1 NAMIGERE.92 vertex2 LVHEJIN.68
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0.2,-0.03
+0.2,0.2,-0.035
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1e48 vertex1 TAOCIWA1.74 vertex2 TAOCIWA1.75
+bspline
+2,2,0
+0,0,1,1
+0.015,0.085,0
+0.085,0.085,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1e49 vertex1 TAOCIWA1.75 vertex2 TAOCIWA1.76
+bspline
+2,2,0
+0,0,1,1
+0.085,0.085,0
+0.085,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1e50 vertex1 TAOCIWA1.76 vertex2 TAOCIWA1.77
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.015,0
+0.015,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1e51 vertex1 TAOCIWA1.77 vertex2 TAOCIWA1.74
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.015,0
+0.015,0.085,0
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2e52 vertex1 FCA15.249 vertex2 FCA15.248
+bspline
+2,2,0
+0,0,1,1
+0.015,0.015,0.04
+0.085,0.015,0.04
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2e53 vertex1 FCA15.248 vertex2 FCA15.245
+bspline
+2,2,0
+0,0,1,1
+0.085,0.015,0.04
+0.085,0.085,0.04
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2e54 vertex1 FCA15.245 vertex2 FCA15.244
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.085,0.04
+0.015,0.085,0.04
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2e55 vertex1 FCA15.244 vertex2 FCA15.249
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.085,0.04
+0.015,0.015,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3e57 vertex1 TAOCIWA1.76 vertex2 FCA15.248
+bspline
+2,2,0
+0,0,1,1
+0.085,0.015,0
+0.085,0.015,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3e59 vertex1 FCA15.249 vertex2 TAOCIWA1.77
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.015,0.04
+0.015,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4e61 vertex1 TAOCIWA1.74 vertex2 FCA15.244
+bspline
+2,2,0
+0,0,1,1
+0.015,0.085,0
+0.015,0.085,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4e63 vertex1 FCA15.245 vertex2 TAOCIWA1.75
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.085,0.04
+0.085,0.085,0
+define_curve family NAMIGERE tetra_size 1e+010 name box8.NAMIGERE.00.S3e165 vertex1 NAMIGERE.89 vertex2 NAMIGERE.90
+bspline
+2,2,0
+0,0,1,1
+0.2,0,-0.029999999329448
+0.2,0,6.7055225261292e-010
+define_curve family NAMIGERE tetra_size 1e+010 name box8.NAMIGERE.00.S3e167 vertex1 NAMIGERE.91 vertex2 NAMIGERE.88
+bspline
+2,2,0
+-1,-1,-0,-0
+0,0,6.7055225261292e-010
+0,0,-0.029999999329448
+define_curve family NAMIGERE tetra_size 1e+010 name box8.NAMIGERE.00.S4e169 vertex1 NAMIGERE.93 vertex2 NAMIGERE.94
+bspline
+2,2,0
+0,0,1,1
+0,0.2,-0.029999999329448
+0,0.2,6.7055225261292e-010
+define_curve family NAMIGERE tetra_size 1e+010 name box8.NAMIGERE.00.S4e171 vertex1 NAMIGERE.95 vertex2 NAMIGERE.92
+bspline
+2,2,0
+-1,-1,-0,-0
+0.2,0.2,6.7055225261292e-010
+0.2,0.2,-0.029999999329448
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0e189 vertex1 TAOCIWA1.111 vertex2 TAOCIWA1.113
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.085,0
+0.18500000298023,0.085,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0e191 vertex1 TAOCIWA1.114 vertex2 TAOCIWA1.112
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.085,0.04
+0.11500000298023,0.085,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0e193 vertex1 TAOCIWA1.115 vertex2 TAOCIWA1.117
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.015,0
+0.11500000298023,0.015,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0e195 vertex1 TAOCIWA1.118 vertex2 TAOCIWA1.116
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.015,0.04
+0.18500000298023,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0e200 vertex1 TAOCIWA1.111 vertex2 TAOCIWA1.112
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.085,0
+0.11500000298023,0.085,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0e201 vertex1 TAOCIWA1.112 vertex2 TAOCIWA1.115
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.085,0
+0.11500000298023,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0e202 vertex1 TAOCIWA1.115 vertex2 TAOCIWA1.116
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.015,0
+0.18500000298023,0.015,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0e203 vertex1 TAOCIWA1.116 vertex2 TAOCIWA1.111
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.015,0
+0.18500000298023,0.085,0
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0e204 vertex1 TAOCIWA1.130 vertex2 TAOCIWA1.129
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.18500000298023,0.04
+0.11500000298023,0.18500000298023,0.04
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0e206 vertex1 TAOCIWA1.134 vertex2 TAOCIWA1.133
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.11500000298023,0.04
+0.18500000298023,0.11500000298023,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.0e209 vertex1 TAOCIWA1.140 vertex2 TAOCIWA1.129
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.18500000298023,0
+0.11500000298023,0.18500000298023,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.0e211 vertex1 TAOCIWA1.130 vertex2 TAOCIWA1.138
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.18500000298023,0.04
+0.18500000298023,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.0e213 vertex1 TAOCIWA1.137 vertex2 TAOCIWA1.133
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.11500000298023,0
+0.18500000298023,0.11500000298023,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.0e215 vertex1 TAOCIWA1.134 vertex2 TAOCIWA1.139
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.11500000298023,0.04
+0.11500000298023,0.11500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.67e233 vertex1 TAOCIWA1.151 vertex2 TAOCIWA1.153
+bspline
+2,2,0
+0,0,1,1
+0.015,0.11500000298023,0
+0.015,0.11500000298023,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.67e235 vertex1 TAOCIWA1.154 vertex2 TAOCIWA1.152
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.11500000298023,0.04
+0.085,0.11500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.68e237 vertex1 TAOCIWA1.155 vertex2 TAOCIWA1.157
+bspline
+2,2,0
+0,0,1,1
+0.085,0.18500000298023,0
+0.085,0.18500000298023,0.04
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.68e239 vertex1 TAOCIWA1.158 vertex2 TAOCIWA1.156
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.18500000298023,0.04
+0.015,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.70e244 vertex1 TAOCIWA1.151 vertex2 TAOCIWA1.152
+bspline
+2,2,0
+0,0,1,1
+0.015,0.11500000298023,0
+0.085,0.11500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.70e245 vertex1 TAOCIWA1.152 vertex2 TAOCIWA1.155
+bspline
+2,2,0
+0,0,1,1
+0.085,0.11500000298023,0
+0.085,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.70e246 vertex1 TAOCIWA1.155 vertex2 TAOCIWA1.156
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.18500000298023,0
+0.015,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.70e247 vertex1 TAOCIWA1.156 vertex2 TAOCIWA1.151
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.18500000298023,0
+0.015,0.11500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0e248 vertex1 TAOCIWA1.137 vertex2 TAOCIWA1.139
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.11500000298023,0
+0.11500000298023,0.11500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0e249 vertex1 TAOCIWA1.139 vertex2 TAOCIWA1.140
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.11500000298023,0
+0.11500000298023,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0e250 vertex1 TAOCIWA1.140 vertex2 TAOCIWA1.138
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.18500000298023,0
+0.18500000298023,0.18500000298023,0
+define_curve family TAOCIWA1 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0e251 vertex1 TAOCIWA1.138 vertex2 TAOCIWA1.137
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.18500000298023,0
+0.18500000298023,0.11500000298023,0
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.69.0e256 vertex1 FCA15.179 vertex2 FCA15.178
+bspline
+2,2,0
+0,0,1,1
+0.015,0.18500000298023,0.07999999910593
+0.085,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.69.0e257 vertex1 FCA15.178 vertex2 FCA15.183
+bspline
+2,2,0
+0,0,1,1
+0.085,0.18500000298023,0.07999999910593
+0.085,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.69.0e258 vertex1 FCA15.183 vertex2 FCA15.182
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.11500000298023,0.07999999910593
+0.015,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.69.0e259 vertex1 FCA15.182 vertex2 FCA15.179
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.11500000298023,0.07999999910593
+0.015,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.68.0e260 vertex1 TAOCIWA1.157 vertex2 TAOCIWA1.158
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.18500000298023,0.03999999910593
+0.015,0.18500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.68.0e261 vertex1 TAOCIWA1.157 vertex2 FCA15.178
+bspline
+2,2,0
+0,0,1,1
+0.085,0.18500000298023,0.03999999910593
+0.085,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.68.0e263 vertex1 FCA15.179 vertex2 TAOCIWA1.158
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.18500000298023,0.07999999910593
+0.015,0.18500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.67.0e264 vertex1 TAOCIWA1.153 vertex2 TAOCIWA1.154
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.11500000298023,0.03999999910593
+0.085,0.11500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.67.0e265 vertex1 TAOCIWA1.153 vertex2 FCA15.182
+bspline
+2,2,0
+0,0,1,1
+0.015,0.11500000298023,0.03999999910593
+0.015,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.67.0e267 vertex1 FCA15.183 vertex2 TAOCIWA1.154
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.11500000298023,0.07999999910593
+0.085,0.11500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S5.66.0e270 vertex1 TAOCIWA1.158 vertex2 TAOCIWA1.153
+bspline
+2,2,0
+0,0,1,1
+0.015,0.18500000298023,0.03999999910593
+0.015,0.11500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S6.65.0e272 vertex1 TAOCIWA1.154 vertex2 TAOCIWA1.157
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.11500000298023,0.03999999910593
+0.085,0.18500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.0.0e285 vertex1 TAOCIWA1.133 vertex2 FCA15.202
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.11500000298023,0.03999999910593
+0.18500000298023,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.0.0e287 vertex1 FCA15.203 vertex2 TAOCIWA1.134
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.11500000298023,0.07999999910593
+0.11500000298023,0.11500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.0.0e289 vertex1 TAOCIWA1.129 vertex2 FCA15.206
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.18500000298023,0.03999999910593
+0.11500000298023,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.0.0e291 vertex1 FCA15.207 vertex2 TAOCIWA1.130
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.18500000298023,0.07999999910593
+0.18500000298023,0.18500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0.0e292 vertex1 FCA15.207 vertex2 FCA15.206
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.18500000298023,0.07999999910593
+0.11500000298023,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0.0e293 vertex1 FCA15.206 vertex2 FCA15.203
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.18500000298023,0.07999999910593
+0.11500000298023,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0.0e294 vertex1 FCA15.203 vertex2 FCA15.202
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.11500000298023,0.07999999910593
+0.18500000298023,0.11500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.0.0e295 vertex1 FCA15.202 vertex2 FCA15.207
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.11500000298023,0.07999999910593
+0.18500000298023,0.18500000298023,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.84e300 vertex1 FCA15.223 vertex2 FCA15.222
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.015,0.07999999910593
+0.11500000298023,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.84e301 vertex1 FCA15.222 vertex2 FCA15.227
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.015,0.07999999910593
+0.11500000298023,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.84e302 vertex1 FCA15.227 vertex2 FCA15.226
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.085,0.07999999910593
+0.18500000298023,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.0.84e303 vertex1 FCA15.226 vertex2 FCA15.223
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.085,0.07999999910593
+0.18500000298023,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.85e304 vertex1 TAOCIWA1.117 vertex2 TAOCIWA1.118
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.015,0.03999999910593
+0.18500000298023,0.015,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.85e305 vertex1 TAOCIWA1.117 vertex2 FCA15.222
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.015,0.03999999910593
+0.11500000298023,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.0.85e307 vertex1 FCA15.223 vertex2 TAOCIWA1.118
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.015,0.07999999910593
+0.18500000298023,0.015,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.86e308 vertex1 TAOCIWA1.113 vertex2 TAOCIWA1.114
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.085,0.03999999910593
+0.11500000298023,0.085,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.86e309 vertex1 TAOCIWA1.113 vertex2 FCA15.226
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.085,0.03999999910593
+0.18500000298023,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.0.86e311 vertex1 FCA15.227 vertex2 TAOCIWA1.114
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.085,0.07999999910593
+0.11500000298023,0.085,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S5.0.87e314 vertex1 TAOCIWA1.118 vertex2 TAOCIWA1.113
+bspline
+2,2,0
+0,0,1,1
+0.18500000298023,0.015,0.03999999910593
+0.18500000298023,0.085,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S6.0.88e316 vertex1 TAOCIWA1.114 vertex2 TAOCIWA1.117
+bspline
+2,2,0
+-1,-1,-0,-0
+0.11500000298023,0.085,0.03999999910593
+0.11500000298023,0.015,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.91e329 vertex1 FCA15.244 vertex2 FCA15.246
+bspline
+2,2,0
+0,0,1,1
+0.015,0.085,0.03999999910593
+0.015,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S4.91e331 vertex1 FCA15.247 vertex2 FCA15.245
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.085,0.07999999910593
+0.085,0.085,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.92e333 vertex1 FCA15.248 vertex2 FCA15.250
+bspline
+2,2,0
+0,0,1,1
+0.085,0.015,0.03999999910593
+0.085,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S3.92e335 vertex1 FCA15.251 vertex2 FCA15.249
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.015,0.07999999910593
+0.015,0.015,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.93e336 vertex1 FCA15.251 vertex2 FCA15.250
+bspline
+2,2,0
+0,0,1,1
+0.015,0.015,0.07999999910593
+0.085,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.93e337 vertex1 FCA15.250 vertex2 FCA15.247
+bspline
+2,2,0
+0,0,1,1
+0.085,0.015,0.07999999910593
+0.085,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.93e338 vertex1 FCA15.247 vertex2 FCA15.246
+bspline
+2,2,0
+-1,-1,-0,-0
+0.085,0.085,0.07999999910593
+0.015,0.085,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S2.93e339 vertex1 FCA15.246 vertex2 FCA15.251
+bspline
+2,2,0
+-1,-1,-0,-0
+0.015,0.085,0.07999999910593
+0.015,0.015,0.07999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0.0e345 vertex1 TAOCIWA1.134 vertex2 TAOCIWA1.129
+bspline
+2,2,0
+0,0,1,1
+0.11500000298023,0.11500000298023,0.03999999910593
+0.11500000298023,0.18500000298023,0.03999999910593
+define_curve family FCA15 tetra_size 1e+010 name box8.TAOCIWA1.00.S1.0.0.0e347 vertex1 TAOCIWA1.130 vertex2 TAOCIWA1.133
+bspline
+2,2,0
+-1,-1,-0,-0
+0.18500000298023,0.18500000298023,0.03999999910593
+0.18500000298023,0.11500000298023,0.03999999910593
+define_surface name box8.GEOM.02.S1 family TANTAN_INNER tetra_size 1e+010
+trim_surface n_loops 5
+loop n_curves 4
+coedge 3dcurve   box8.GEOM.02.S1e2
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.GEOM.02.S1e3
+polyline n_points 2
+0,1
+0,0
+coedge 3dcurve   box8.GEOM.02.S1e0
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.GEOM.02.S1e1
+polyline n_points 2
+1,0
+1,1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1e50
+polyline n_points 2
+0.074999995529652,0.92500001192093
+0.42500001192093,0.92500001192093
+coedge 3dcurve - box8.TAOCIWA1.00.S1e49
+polyline n_points 2
+0.42500001192093,0.92500001192093
+0.42500001192093,0.57499998807907
+coedge 3dcurve - box8.TAOCIWA1.00.S1e48
+polyline n_points 2
+0.42500001192093,0.57499998807907
+0.074999995529652,0.57499998807907
+coedge 3dcurve - box8.TAOCIWA1.00.S1e51
+polyline n_points 2
+0.074999995529652,0.57499998807907
+0.074999995529652,0.92500001192093
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e202
+polyline n_points 2
+0.57499998807907,0.92500001192093
+0.92500001192093,0.92500001192093
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e203
+polyline n_points 2
+0.92500001192093,0.92500001192093
+0.92500001192093,0.57499998807907
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e200
+polyline n_points 2
+0.92500001192093,0.57499998807907
+0.57499998807907,0.57499998807907
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e201
+polyline n_points 2
+0.57499998807907,0.57499998807907
+0.57499998807907,0.92500001192093
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e246
+polyline n_points 2
+0.42500001192093,0.074999988079071
+0.074999995529652,0.074999988079071
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e247
+polyline n_points 2
+0.074999995529652,0.074999988079071
+0.074999995529652,0.42499998211861
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e244
+polyline n_points 2
+0.074999995529652,0.42499998211861
+0.42500001192093,0.42499998211861
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e245
+polyline n_points 2
+0.42500001192093,0.42499998211861
+0.42500001192093,0.074999988079071
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e250
+polyline n_points 2
+0.92500001192093,0.074999988079071
+0.57499998807907,0.074999988079071
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e249
+polyline n_points 2
+0.57499998807907,0.074999988079071
+0.57499998807907,0.42499998211861
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e248
+polyline n_points 2
+0.57499998807907,0.42499998211861
+0.92500001192093,0.42499998211861
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e251
+polyline n_points 2
+0.92500001192093,0.42499998211861
+0.92500001192093,0.074999988079071
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0.2,0
+0.2,0.2,0
+0,0,0
+0.2,0,0
+define_surface name box8.GEOM.02.S2 family TANTAN_OUTER tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.GEOM.02.S2e4
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.GEOM.02.S2e5
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.GEOM.02.S2e6
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.GEOM.02.S2e7
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,0.1
+0.2,0,0.1
+0,0.2,0.1
+0.2,0.2,0.1
+define_surface name box8.GEOM.02.S3 family TANTAN_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.GEOM.02.S1e2
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.GEOM.02.S3e9
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.GEOM.02.S2e4
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.GEOM.02.S3e11
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,0
+0.2,0,0
+0,0,0.1
+0.2,0,0.1
+define_surface name box8.GEOM.02.S4 family TANTAN_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.GEOM.02.S1e0
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.GEOM.02.S4e13
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.GEOM.02.S2e6
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.GEOM.02.S4e15
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0.2,0
+0,0.2,0
+0.2,0.2,0.1
+0,0.2,0.1
+define_surface name box8.GEOM.02.S5 family TANTAN_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.GEOM.02.S2e7
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.GEOM.02.S4e13
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.GEOM.02.S1e3
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.GEOM.02.S3e11
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,0.1
+0,0.2,0.1
+0,0,0
+0,0.2,0
+define_surface name box8.GEOM.02.S6 family TANTAN_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.GEOM.02.S1e1
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.GEOM.02.S4e15
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.GEOM.02.S2e5
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.GEOM.02.S3e9
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0,0
+0.2,0.2,0
+0.2,0,0.1
+0.2,0.2,0.1
+define_surface name box8.NAMIGERE.00.S1 family NAMIGERE_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.LVHEJIN.00.S2e38
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.LVHEJIN.00.S2e37
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.LVHEJIN.00.S2e36
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.LVHEJIN.00.S2e39
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0.2,-0.029999999329448
+0.2,0.2,-0.029999999329448
+0,0,-0.029999999329448
+0.2,0,-0.029999999329448
+define_surface name box8.NAMIGERE.00.S3 family NAMIGERE_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.LVHEJIN.00.S2e36
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.NAMIGERE.00.S3e165
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.GEOM.02.S1e2
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.NAMIGERE.00.S3e167
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,-0.029999999329448
+0.2,0,-0.029999999329448
+0,0,6.7055225261292e-010
+0.2,0,6.7055225261292e-010
+define_surface name box8.NAMIGERE.00.S4 family NAMIGERE_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.LVHEJIN.00.S2e38
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.NAMIGERE.00.S4e169
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.GEOM.02.S1e0
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.NAMIGERE.00.S4e171
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0.2,-0.029999999329448
+0,0.2,-0.029999999329448
+0.2,0.2,6.7055225261292e-010
+0,0.2,6.7055225261292e-010
+define_surface name box8.NAMIGERE.00.S5 family NAMIGERE_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.GEOM.02.S1e3
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.NAMIGERE.00.S4e169
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.LVHEJIN.00.S2e39
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.NAMIGERE.00.S3e167
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,6.7055225261292e-010
+0,0.2,6.7055225261292e-010
+0,0,-0.029999999329448
+0,0.2,-0.029999999329448
+define_surface name box8.NAMIGERE.00.S6 family NAMIGERE_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.LVHEJIN.00.S2e37
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.NAMIGERE.00.S4e171
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.GEOM.02.S1e1
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.NAMIGERE.00.S3e165
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0,-0.029999999329448
+0.2,0.2,-0.029999999329448
+0.2,0,6.7055225261292e-010
+0.2,0.2,6.7055225261292e-010
+define_surface name box8.LVHEJIN.00.S1 family LVHEJIN_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.LVHEJIN.00.S1e32
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.LVHEJIN.00.S1e33
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.LVHEJIN.00.S1e34
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.LVHEJIN.00.S1e35
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0.2,-0.035
+0.2,0.2,-0.035
+0,0,-0.035
+0.2,0,-0.035
+define_surface name box8.LVHEJIN.00.S3 family LVHEJIN_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.LVHEJIN.00.S1e34
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.LVHEJIN.00.S3e41
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.LVHEJIN.00.S2e36
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.LVHEJIN.00.S3e43
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,-0.035
+0.2,0,-0.035
+0,0,-0.03
+0.2,0,-0.03
+define_surface name box8.LVHEJIN.00.S4 family LVHEJIN_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.LVHEJIN.00.S1e32
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.LVHEJIN.00.S4e45
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.LVHEJIN.00.S2e38
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.LVHEJIN.00.S4e47
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0.2,-0.035
+0,0.2,-0.035
+0.2,0.2,-0.03
+0,0.2,-0.03
+define_surface name box8.LVHEJIN.00.S5 family LVHEJIN_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.LVHEJIN.00.S2e39
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.LVHEJIN.00.S4e45
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.LVHEJIN.00.S1e35
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.LVHEJIN.00.S3e43
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0,0,-0.03
+0,0.2,-0.03
+0,0,-0.035
+0,0.2,-0.035
+define_surface name box8.LVHEJIN.00.S6 family LVHEJIN_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.LVHEJIN.00.S1e33
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.LVHEJIN.00.S4e47
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.LVHEJIN.00.S2e37
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.LVHEJIN.00.S3e41
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.2,0,-0.035
+0.2,0.2,-0.035
+0.2,0,-0.03
+0.2,0.2,-0.03
+define_surface name box8.TAOCIWA1.00.S1 family TAOCIWA1_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1e48
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S1e49
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1e50
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1e51
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.085,0
+0.085,0.085,0
+0.015,0.015,0
+0.085,0.015,0
+define_surface name box8.TAOCIWA1.00.S2 family FCA1_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2e52
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S2e53
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2e54
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2e55
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0.04
+0.085,0.015,0.04
+0.015,0.085,0.04
+0.085,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S3 family TAOCIWA1_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1e50
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3e57
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2e52
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3e59
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0
+0.085,0.015,0
+0.015,0.015,0.04
+0.085,0.015,0.04
+define_surface name box8.TAOCIWA1.00.S4 family TAOCIWA1_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1e48
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4e61
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2e54
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4e63
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.085,0
+0.015,0.085,0
+0.085,0.085,0.04
+0.015,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S5 family TAOCIWA1_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S2e55
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4e61
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1e51
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3e59
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0.04
+0.015,0.085,0.04
+0.015,0.015,0
+0.015,0.085,0
+define_surface name box8.TAOCIWA1.00.S6 family TAOCIWA1_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1e49
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4e63
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2e53
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3e57
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.015,0
+0.085,0.085,0
+0.085,0.015,0.04
+0.085,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S6.0 family TAOCIWA2_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0e201
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0e191
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S6.0.88e316
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0e193
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.015,0
+0.11500000298023,0.085,0
+0.11500000298023,0.015,0.04
+0.11500000298023,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S5.0 family TAOCIWA2_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S5.0.87e314
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0e189
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0e203
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0e195
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0.04
+0.18500000298023,0.085,0.04
+0.18500000298023,0.015,0
+0.18500000298023,0.085,0
+define_surface name box8.TAOCIWA1.00.S4.0 family TAOCIWA2_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0e200
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0e189
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.86e308
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0e191
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.085,0
+0.18500000298023,0.085,0
+0.11500000298023,0.085,0.04
+0.18500000298023,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S3.0 family TAOCIWA2_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0e202
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0e193
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.85e304
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0e195
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0
+0.11500000298023,0.015,0
+0.18500000298023,0.015,0.04
+0.11500000298023,0.015,0.04
+define_surface name box8.TAOCIWA1.00.S2.0 family FCA4_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.85e304
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S6.0.88e316
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.86e308
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S5.0.87e314
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0.04
+0.11500000298023,0.015,0.04
+0.18500000298023,0.085,0.04
+0.11500000298023,0.085,0.04
+define_surface name box8.TAOCIWA1.00.S1.0 family TAOCIWA2_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e200
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e201
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e202
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0e203
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.085,0
+0.11500000298023,0.085,0
+0.18500000298023,0.015,0
+0.11500000298023,0.015,0
+define_surface name box8.TAOCIWA1.00.S2.0.0 family FCA3_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0e204
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0.0e345
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0e206
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0.0e347
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0.04
+0.11500000298023,0.18500000298023,0.04
+0.18500000298023,0.11500000298023,0.04
+0.11500000298023,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S3.0.0 family TAOCIWA3_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e250
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.0e209
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0e204
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.0e211
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0
+0.11500000298023,0.18500000298023,0
+0.18500000298023,0.18500000298023,0.04
+0.11500000298023,0.18500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S4.0.0 family TAOCIWA3_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e248
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.0e213
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0e206
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.0e215
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.11500000298023,0
+0.18500000298023,0.11500000298023,0
+0.11500000298023,0.11500000298023,0.04
+0.18500000298023,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S5.0.0 family TAOCIWA3_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0.0e347
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.0e213
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e251
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.0e211
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0.04
+0.18500000298023,0.11500000298023,0.04
+0.18500000298023,0.18500000298023,0
+0.18500000298023,0.11500000298023,0
+define_surface name box8.TAOCIWA1.00.S6.0.0 family TAOCIWA3_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0e249
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.0e215
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0.0e345
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.0e209
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.18500000298023,0
+0.11500000298023,0.11500000298023,0
+0.11500000298023,0.18500000298023,0.04
+0.11500000298023,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S6.65 family TAOCIWA4_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.70e245
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67e235
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S6.65.0e272
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68e237
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.18500000298023,0
+0.085,0.11500000298023,0
+0.085,0.18500000298023,0.04
+0.085,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S5.66 family TAOCIWA4_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S5.66.0e270
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67e233
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1.70e247
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68e239
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0.04
+0.015,0.11500000298023,0.04
+0.015,0.18500000298023,0
+0.015,0.11500000298023,0
+define_surface name box8.TAOCIWA1.00.S4.67 family TAOCIWA4_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.70e244
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.67e233
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.67.0e264
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.67e235
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.11500000298023,0
+0.015,0.11500000298023,0
+0.085,0.11500000298023,0.04
+0.015,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S3.68 family TAOCIWA4_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.70e246
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.68e237
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.68.0e260
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.68e239
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0
+0.085,0.18500000298023,0
+0.015,0.18500000298023,0.04
+0.085,0.18500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S2.69 family FCA2_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68.0e260
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S6.65.0e272
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67.0e264
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S5.66.0e270
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0.04
+0.085,0.18500000298023,0.04
+0.015,0.11500000298023,0.04
+0.085,0.11500000298023,0.04
+define_surface name box8.TAOCIWA1.00.S1.70 family TAOCIWA4_DOWN1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e244
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e245
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e246
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.70e247
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.11500000298023,0
+0.085,0.11500000298023,0
+0.015,0.18500000298023,0
+0.085,0.18500000298023,0
+define_surface name box8.TAOCIWA1.00.S1.0.0 family TAOCIWA3_DOWN tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0e248
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0e249
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0e250
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S1.0.0e251
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.11500000298023,0
+0.11500000298023,0.11500000298023,0
+0.18500000298023,0.18500000298023,0
+0.11500000298023,0.18500000298023,0
+define_surface name box8.TAOCIWA1.00.S2.69.0 family FCA2_UP tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.69.0e256
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S2.69.0e257
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.69.0e258
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.69.0e259
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0.07999999910593
+0.085,0.18500000298023,0.07999999910593
+0.015,0.11500000298023,0.07999999910593
+0.085,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S3.68.0 family FCA2_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68.0e260
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.68.0e261
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.69.0e256
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.68.0e263
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0.03999999910593
+0.085,0.18500000298023,0.03999999910593
+0.015,0.18500000298023,0.07999999910593
+0.085,0.18500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S4.67.0 family FCA2_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67.0e264
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.67.0e265
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.69.0e258
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.67.0e267
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.11500000298023,0.03999999910593
+0.015,0.11500000298023,0.03999999910593
+0.085,0.11500000298023,0.07999999910593
+0.015,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S5.66.0 family FCA2_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S2.69.0e259
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67.0e265
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S5.66.0e270
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68.0e263
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.18500000298023,0.07999999910593
+0.015,0.11500000298023,0.07999999910593
+0.015,0.18500000298023,0.03999999910593
+0.015,0.11500000298023,0.03999999910593
+define_surface name box8.TAOCIWA1.00.S6.65.0 family FCA2_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S6.65.0e272
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.67.0e267
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.69.0e257
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.68.0e261
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.18500000298023,0.03999999910593
+0.085,0.11500000298023,0.03999999910593
+0.085,0.18500000298023,0.07999999910593
+0.085,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S6.0.0.0 family FCA3_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0.0e345
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.0.0e287
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0.0e293
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.0.0e289
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.18500000298023,0.03999999910593
+0.11500000298023,0.11500000298023,0.03999999910593
+0.11500000298023,0.18500000298023,0.07999999910593
+0.11500000298023,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S5.0.0.0 family FCA3_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0.0e295
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.0.0e285
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S1.0.0.0e347
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.0.0e291
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0.07999999910593
+0.18500000298023,0.11500000298023,0.07999999910593
+0.18500000298023,0.18500000298023,0.03999999910593
+0.18500000298023,0.11500000298023,0.03999999910593
+define_surface name box8.TAOCIWA1.00.S4.0.0.0 family FCA3_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0e206
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.0.0e285
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0.0e294
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.0.0e287
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.11500000298023,0.03999999910593
+0.18500000298023,0.11500000298023,0.03999999910593
+0.11500000298023,0.11500000298023,0.07999999910593
+0.18500000298023,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S3.0.0.0 family FCA3_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0e204
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.0.0e289
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.0.0e292
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.0.0e291
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0.03999999910593
+0.11500000298023,0.18500000298023,0.03999999910593
+0.18500000298023,0.18500000298023,0.07999999910593
+0.11500000298023,0.18500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S2.0.0.0 family FCA3_UP tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0.0e292
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0.0e293
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0.0e294
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.0.0e295
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.18500000298023,0.07999999910593
+0.11500000298023,0.18500000298023,0.07999999910593
+0.18500000298023,0.11500000298023,0.07999999910593
+0.11500000298023,0.11500000298023,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S2.0.84 family FCA4_UP tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.84e300
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.84e301
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.84e302
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.0.84e303
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0.07999999910593
+0.11500000298023,0.015,0.07999999910593
+0.18500000298023,0.085,0.07999999910593
+0.11500000298023,0.085,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S3.0.85 family FCA4_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.85e304
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.85e305
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.84e300
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.0.85e307
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0.03999999910593
+0.11500000298023,0.015,0.03999999910593
+0.18500000298023,0.015,0.07999999910593
+0.11500000298023,0.015,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S4.0.86 family FCA4_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.86e308
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.86e309
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.84e302
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.0.86e311
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.085,0.03999999910593
+0.18500000298023,0.085,0.03999999910593
+0.11500000298023,0.085,0.07999999910593
+0.18500000298023,0.085,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S5.0.87 family FCA4_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.84e303
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.86e309
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S5.0.87e314
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.85e307
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.18500000298023,0.015,0.07999999910593
+0.18500000298023,0.085,0.07999999910593
+0.18500000298023,0.015,0.03999999910593
+0.18500000298023,0.085,0.03999999910593
+define_surface name box8.TAOCIWA1.00.S6.0.88 family FCA4_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S6.0.88e316
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.0.86e311
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.0.84e301
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.0.85e305
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.11500000298023,0.015,0.03999999910593
+0.11500000298023,0.085,0.03999999910593
+0.11500000298023,0.015,0.07999999910593
+0.11500000298023,0.085,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S6.89 family FCA1_SIDE3 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2e53
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.91e331
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.93e337
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.92e333
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.015,0.03999999910593
+0.085,0.085,0.03999999910593
+0.085,0.015,0.07999999910593
+0.085,0.085,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S5.90 family FCA1_SIDE1 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve - box8.TAOCIWA1.00.S2.93e339
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve - box8.TAOCIWA1.00.S4.91e329
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2e55
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve - box8.TAOCIWA1.00.S3.92e335
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0.07999999910593
+0.015,0.085,0.07999999910593
+0.015,0.015,0.03999999910593
+0.015,0.085,0.03999999910593
+define_surface name box8.TAOCIWA1.00.S4.91 family FCA1_SIDE4 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2e54
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S4.91e329
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.93e338
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S4.91e331
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.085,0.085,0.03999999910593
+0.015,0.085,0.03999999910593
+0.085,0.085,0.07999999910593
+0.015,0.085,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S3.92 family FCA1_SIDE2 tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2e52
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S3.92e333
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve - box8.TAOCIWA1.00.S2.93e336
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S3.92e335
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0.03999999910593
+0.085,0.015,0.03999999910593
+0.015,0.015,0.07999999910593
+0.085,0.015,0.07999999910593
+define_surface name box8.TAOCIWA1.00.S2.93 family FCA1_UP tetra_size 1e+010
+trim_surface n_loops 1
+loop n_curves 4
+coedge 3dcurve   box8.TAOCIWA1.00.S2.93e336
+polyline n_points 2
+0,0
+1,0
+coedge 3dcurve   box8.TAOCIWA1.00.S2.93e337
+polyline n_points 2
+1,0
+1,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.93e338
+polyline n_points 2
+1,1
+0,1
+coedge 3dcurve   box8.TAOCIWA1.00.S2.93e339
+polyline n_points 2
+0,1
+0,0
+bspline
+2,2,2,2,0
+0,0,1,1
+0,0,1,1
+0.015,0.015,0.07999999910593
+0.085,0.015,0.07999999910593
+0.015,0.085,0.07999999910593
+0.085,0.085,0.07999999910593
+affix 0
+define_model 1e+010 reference_size 1
+define_prism_meshing_parameters law 0 nlay 3 hratio 1.2 min_quality 0.01 fillet 0.1 tetra_smooth_limit 0.3
+return

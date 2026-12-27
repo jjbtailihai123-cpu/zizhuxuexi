@@ -1,0 +1,685 @@
+# Written by ICEM CFD 16.2, user sunha, Sun Dec 27 18:03:06 涓­鍥芥爣鍑嗘椂闂´ 2026
+
+begin family TANTAN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3391420 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN
+
+begin family NAMIGERE
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 13023000 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE
+
+begin family LVHEJIN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 11547600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN
+
+begin family TAOCIWA1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 9168690 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1
+
+begin family FCA15
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16343600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA15
+
+begin family TANTAN_OUTER
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 6748210 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_OUTER
+
+begin family TANTAN_INNER
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 14824300 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_INNER
+
+begin family TANTAN_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 4406530 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_SIDE1
+
+begin family TANTAN_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16084500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_SIDE2
+
+begin family TANTAN_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3398810 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_SIDE3
+
+begin family TANTAN_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 12989400 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TANTAN_SIDE4
+
+begin family NAMIGERE_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16069500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE_SIDE1
+
+begin family NAMIGERE_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 4456000 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE_SIDE2
+
+begin family NAMIGERE_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 6697980 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE_SIDE3
+
+begin family NAMIGERE_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 14849100 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE_SIDE4
+
+begin family NAMIGERE_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3382490 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family NAMIGERE_DOWN
+
+begin family LVHEJIN_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3373040 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN_SIDE1
+
+begin family LVHEJIN_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16659800 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN_SIDE2
+
+begin family LVHEJIN_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3406430 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN_SIDE3
+
+begin family LVHEJIN_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 9122790 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN_SIDE4
+
+begin family LVHEJIN_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 10802700 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family LVHEJIN_DOWN
+
+begin family TAOCIWA1_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16665100 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1_SIDE1
+
+begin family TAOCIWA1_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3404150 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1_SIDE2
+
+begin family TAOCIWA1_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 10761200 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1_SIDE3
+
+begin family TAOCIWA1_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 11586900 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1_SIDE4
+
+begin family TAOCIWA1_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3366650 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA1_DOWN
+
+begin family TAOCIWA2_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16528200 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA2_SIDE1
+
+begin family TAOCIWA2_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3407190 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA2_SIDE2
+
+begin family TAOCIWA2_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 8336370 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA2_SIDE3
+
+begin family TAOCIWA2_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 13675600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA2_SIDE4
+
+begin family TAOCIWA2_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3376110 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA2_DOWN
+
+begin family TAOCIWA3_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3385560 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA3_DOWN
+
+begin family TAOCIWA3_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15676300 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA3_SIDE1
+
+begin family TAOCIWA3_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5176630 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA3_SIDE2
+
+begin family TAOCIWA3_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5911550 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA3_SIDE3
+
+begin family TAOCIWA3_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15304500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA3_SIDE4
+
+begin family TAOCIWA4_DOWN1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3393970 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA4_DOWN1
+
+begin family TAOCIWA4_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 14234500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA4_SIDE1
+
+begin family TAOCIWA4_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 7598900 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA4_SIDE2
+
+begin family TAOCIWA4_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3688450 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA4_SIDE3
+
+begin family TAOCIWA4_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16343600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family TAOCIWA4_SIDE4
+
+begin family FCA1_UP
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3405420 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_UP
+
+begin family FCA1_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3400850 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_DOWN
+
+begin family FCA1_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 12268500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_SIDE1
+
+begin family FCA1_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 10018600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_SIDE2
+
+begin family FCA1_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3369720 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_SIDE3
+
+begin family FCA1_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16727900 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA1_SIDE4
+
+begin family FCA2_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 12304900 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_SIDE1
+
+begin family FCA2_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3379430 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_SIDE2
+
+begin family FCA2_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16331600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_SIDE3
+
+begin family FCA2_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3735110 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_SIDE4
+
+begin family FCA2_UP
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 7549940 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_UP
+
+begin family FCA2_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 9974750 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA2_DOWN
+
+begin family FCA3_UP
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15694600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_UP
+
+begin family FCA3_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 14262300 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_DOWN
+
+begin family FCA3_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3388620 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_SIDE1
+
+begin family FCA3_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15283100 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_SIDE2
+
+begin family FCA3_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5962550 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_SIDE3
+
+begin family FCA3_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5125120 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA3_SIDE4
+
+begin family FCA4_UP
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3402630 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_UP
+
+begin family FCA4_DOWN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3396520 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_DOWN
+
+begin family FCA4_SIDE1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 13644700 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_SIDE1
+
+begin family FCA4_SIDE2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 8383800 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_SIDE2
+
+begin family FCA4_SIDE3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3363580 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_SIDE3
+
+begin family FCA4_SIDE4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 16537100 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family FCA4_SIDE4
+
+begin family BLOCK_LVHEJIN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5176630 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_LVHEJIN
+
+begin family BLOCK_NAMIGERE
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 5911550 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_NAMIGERE
+
+begin family BLOCK_TAOCIWA1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3393970 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_TAOCIWA1
+
+begin family BLOCK_TAOCIWA2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 14234500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_TAOCIWA2
+
+begin family BLOCK_TAOCIWA3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 7598900 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_TAOCIWA3
+
+begin family BLOCK_TAOCIWA4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3688450 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_TAOCIWA4
+
+begin family BLOCK_FCA15_1
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 8336370 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_FCA15_1
+
+begin family BLOCK_FCA15_2
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 13675600 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_FCA15_2
+
+begin family BLOCK_FCA15_3
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 3385560 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_FCA15_3
+
+begin family BLOCK_FCA15_4
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15676300 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_FCA15_4
+
+begin family BLOCK_TANTAN
+    begin solver "ANSYS CFX"
+        begin bctype color
+            active 1
+            color 15304500 1
+        end bctype color
+    end solver "ANSYS CFX"
+end family BLOCK_TANTAN

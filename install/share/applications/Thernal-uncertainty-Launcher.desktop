@@ -1,0 +1,10 @@
+[Desktop Entry]
+ Type=Application
+ Name=Launcher
+ Comment=前后处理+并行求解一体化程序
+ Exec=/home/user/热防护预示不确定分析软件(新基线)/Linux-version-20261223/install/start_Launcher_gui.sh
+ Icon=/home/user/热防护预示不确定分析软件(新基线)/Linux-version-20261223/install/bin/icon.png
+ Icon=application-x-excutable
+ Terminal=false
+ Categories=Science;Engineering;
+ StartupNotify=true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+ Type=Application
+ Name=Postprocess
+ Comment=前后处理+并行求解一体化程序
+ Exec=/home/user/热防护预示不确定分析软件(新基线)/Linux-version-20261223/install/start_Postprocess_gui.sh
+ Icon=application-x-excutable
+ Terminal=false
+ Categories=Science;Engineering;
+ StartupNotify=true
